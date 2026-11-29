@@ -1,4 +1,4 @@
-_Page: Pioneer Quality Consulting · source: `index.html` · text only._
+_Page: ISO Consulting in Mississauga | Pioneer Quality Consulting · source: `index.html` · text only._
 
 Pioneer Quality Consulting Inc. · Mississauga, Ontario
 
