@@ -10,7 +10,7 @@ Consulting, training and auditing for ISO management systems, from the first pre
 
 - ISO 14001:2015
 
-- OHSAS 18001:2007
+- ISO 45001:2018
 
 Our services (links to: services page) Contact us (links to: contact-us page)
 
@@ -86,7 +86,7 @@ We can train your staff as internal auditors, or run the internal audits ourselv
 
 ### External audit
 
-We coach your team on working with the external auditors, with practical strategies that take the stress out of the day. We have a perfect record of successful registration. We guarantee you will pass your first ISO 9001:2015 audit if you follow our plan.
+We coach your team on working with the external auditors, with practical strategies that take the stress out of the day. Our clients have consistently achieved registration, and when you follow our plan you go into your first ISO 9001:2015 audit fully prepared.
 
 ## What we ask of your leadership
 
@@ -120,6 +120,8 @@ Latest
 
 ## ISO 9001 and ISO 14001: the 2026 revisions
 
+ISO 9001 and ISO 14001 are moving to 2026 editions. If you are already certified, we can help you plan the move to the new versions, so the transition becomes part of how your management system already works rather than a last-minute project.
+
 *[Image: assets/img/banner-iso-14001-2026.jpg]*
 
 *[Image: assets/img/banner-iso-9001-2026.jpg]*
@@ -146,5 +148,5 @@ Mississauga, ON L4T 0B4
 
 info@pioneerqualityconsulting.com
 
-© 2015 Pioneer Quality Consulting Inc. All rights reserved.
+© 2015–2026 Pioneer Quality Consulting Inc. All rights reserved.
 

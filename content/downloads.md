@@ -1,10 +1,10 @@
-_Page: Downloads | Pioneer Quality Consulting · source: `downloads/index.html` · text only._
+_Page: Documents | Pioneer Quality Consulting · source: `downloads/index.html` · text only._
 
-Downloads
+Documents
 
 # Quality management system documents
 
-To request a copy of any of these documents, contact us (links to: contact-us page) .
+We have templates for each of the documents below. They are not available to download: to request a copy, contact us (links to: contact-us page).
 
 - Quality Policy
 

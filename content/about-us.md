@@ -6,9 +6,9 @@ _Page: About us | Pioneer Quality Consulting · source: `about-us/index.html` ·
 
 Pioneer Quality Consulting Inc. works with highly qualified, experienced, hands-on consultants in almost every sector, including manufacturing, services, pharmaceuticals, automotive, aerospace and not-for-profit.
 
-We specialize in precision CNC machining, mold making, steel work, construction, and electronics and computer manufacturing.
+We have particular depth in precision CNC machining, mold making, steel work, construction, and electronics and computer manufacturing.
 
-We offer a complete path to certification in ISO 9001, ISO 14001 and OHSAS 18001: consulting, training, and developing and implementing the management system you choose. Once you are certified, we help you maintain the system through mentoring and facilitation, so you stay conformant and keep your certification without fire-fighting nonconformities. That leaves you free to focus on your core business, with ISO certification and best practice giving you a lasting competitive advantage.
+We offer a complete path to certification in ISO 9001, ISO 14001 and ISO 45001: consulting, training, and developing and implementing the management system you choose. Once you are certified, we help you maintain the system through mentoring and facilitation, so you stay conformant and keep your certification without fire-fighting nonconformities. That leaves you free to focus on your core business, with ISO certification and best practice giving you a lasting competitive advantage.
 
 ## Our mission
 

@@ -4,11 +4,11 @@ Services
 
 # Consulting, training and auditing for ISO management systems
 
-- Consulting (links to: home page)
+- Consulting (links to: Consulting section below)
 
-- Training (links to: home page)
+- Training (links to: Training section below)
 
-- Auditing (links to: home page)
+- Auditing (links to: Auditing section below)
 
 ## Consulting
 
@@ -24,7 +24,9 @@ Because we implement management systems through process improvement, any new sys
 
 - Upgrading an environmental management system to ISO 14001:2015
 
-- OHSAS 18001:2007 occupational health and safety management system development and implementation
+- ISO 45001:2018 occupational health and safety management system development and implementation
+
+- Moving an existing ISO 9001 or ISO 14001 system to the 2026 editions
 
 ## Training
 
@@ -38,7 +40,7 @@ We train groups in a classroom setting or work with people one-to-one. Our train
 
 - ISO 14001:2015 environmental management system awareness training
 
-- OHSAS 18001:2007 occupational health and safety management system awareness training
+- ISO 45001:2018 occupational health and safety management system awareness training
 
 ## Auditing
 
